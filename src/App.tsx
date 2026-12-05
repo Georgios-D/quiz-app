@@ -6,6 +6,7 @@ import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 import { ToastContainer } from "react-toastify";
 import "./assets/scss/App.scss";
 import ResultPage from "./pages/ResultPage";
+import HighScoresPage from "./pages/HighScoresPage";
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
           <Route path="/" element={<StartPage />} />
           <Route path="/quiz" element={<QuizPage />} />
           <Route path="/result" element={<ResultPage />} />
+          <Route path="/highscores" element={<HighScoresPage />} />
         </Routes>
       </Container>
 

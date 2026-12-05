@@ -23,3 +23,10 @@ export interface QuizQuestion {
   correctAnswer: string;
   answers: string[];
 }
+
+export interface HighScore {
+  name: string;
+  score: number;
+  total: number;
+  date: string;
+}
