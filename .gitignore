@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local notes, not part of the repo
+CLAUDE.md
+AI-LOGG.md
