@@ -20,7 +20,6 @@ const StartPage = () => {
   } = useForm<QuizSettings>();
   const navigate = useNavigate();
   const onSubmit: SubmitHandler<QuizSettings> = (data) => {
-    console.log(data);
     navigate(
       `/quiz?amount=${data.amount}&category=${data.category}&difficulty=${data.difficulty}`
     );
