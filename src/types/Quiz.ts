@@ -17,3 +17,9 @@ export interface QuizSettings {
   category: number;
   difficulty: string;
 }
+
+export interface QuizQuestion {
+  question: string;
+  correctAnswer: string;
+  answers: string[];
+}

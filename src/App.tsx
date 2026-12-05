@@ -5,21 +5,23 @@ import StartPage from "./pages/StartPage";
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 import { ToastContainer } from "react-toastify";
 import "./assets/scss/App.scss";
+import ResultPage from "./pages/ResultPage";
 
 function App() {
-	return (
-		<div id="App">
-			<Container className="py-4">
-				<Routes>
-					<Route path="/" element={<StartPage />} />
-					<Route path="/quiz" element={<QuizPage />} />
-				</Routes>
-			</Container>
+  return (
+    <div id="App">
+      <Container className="py-4">
+        <Routes>
+          <Route path="/" element={<StartPage />} />
+          <Route path="/quiz" element={<QuizPage />} />
+          <Route path="/result" element={<ResultPage />} />
+        </Routes>
+      </Container>
 
-			<ReactQueryDevtools />
-			<ToastContainer theme="colored" />
-		</div>
-	);
+      <ReactQueryDevtools />
+      <ToastContainer theme="colored" />
+    </div>
+  );
 }
 
 export default App;
